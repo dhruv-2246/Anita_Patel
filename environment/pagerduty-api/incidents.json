@@ -1,0 +1,14 @@
+[
+  {
+    "incident_id": "PI101",
+    "incident_number": "2101",
+    "title": "payments-api settlement delay above 5m",
+    "status": "resolved",
+    "urgency": "high",
+    "service_id": "PS101",
+    "escalation_policy_id": "EP101",
+    "assigned_to": "PU010",
+    "created_at": "2026-08-12T09:00:00Z",
+    "resolved_at": "2026-08-12T10:30:00Z"
+  }
+]

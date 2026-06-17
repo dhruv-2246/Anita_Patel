@@ -1,0 +1,32 @@
+[
+  {
+    "account_id": "user-apatel",
+    "display_name": "Anita Patel",
+    "email": "apatel@meridianuxgroup.com",
+    "active": "true"
+  },
+  {
+    "account_id": "user-lfontaine",
+    "display_name": "Lila Fontaine",
+    "email": "lfontaine@meridianuxgroup.com",
+    "active": "true"
+  },
+  {
+    "account_id": "user-rmehta",
+    "display_name": "Raj Mehta",
+    "email": "rmehta@meridianuxgroup.com",
+    "active": "true"
+  },
+  {
+    "account_id": "user-tbrooks",
+    "display_name": "Tanya Brooks",
+    "email": "tbrooks@meridianuxgroup.com",
+    "active": "true"
+  },
+  {
+    "account_id": "user-cleung",
+    "display_name": "Cass Leung",
+    "email": "cleung@meridianuxgroup.com",
+    "active": "true"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "70001",
+    "issue_id": "50001",
+    "event_id": "f1e2d3c4b5a60718f1e2d3c4b5a60718",
+    "message": "Session token refresh fails on sign-in",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-auth@3.1.0",
+    "user_email": "user-2140@example.com",
+    "date_created": "2026-10-14T08:00:00.000Z"
+  },
+  {
+    "id": "70002",
+    "issue_id": "50001",
+    "event_id": "a9b8c7d6e5f40312a9b8c7d6e5f40312",
+    "message": "Session token refresh fails on sign-in",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-auth@3.1.0",
+    "user_email": "user-2139@example.com",
+    "date_created": "2026-10-13T22:10:00.000Z"
+  },
+  {
+    "id": "70003",
+    "issue_id": "50002",
+    "event_id": "0011223344556677889900aabbccddee",
+    "message": "Thread list pagination stalls on load",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-messaging@2.4.1",
+    "user_email": "user-934@example.com",
+    "date_created": "2026-10-14T07:30:00.000Z"
+  },
+  {
+    "id": "70004",
+    "issue_id": "50003",
+    "event_id": "ffeeddccbbaa00998877665544332211",
+    "message": "Slot picker race on double-tap",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-scheduling@1.9.2",
+    "user_email": "user-612@example.com",
+    "date_created": "2026-10-13T19:00:00.000Z"
+  },
+  {
+    "id": "70005",
+    "issue_id": "50020",
+    "event_id": "123456789abcdef0123456789abcdef0",
+    "message": "Statement PDF render error",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-billing@1.2.0",
+    "user_email": "user-1180@example.com",
+    "date_created": "2026-10-13T08:00:00.000Z"
+  },
+  {
+    "id": "70006",
+    "issue_id": "50010",
+    "event_id": "abcabcabcabcabcabcabcabcabcabcab",
+    "message": "Legacy login CSRF mismatch",
+    "platform": "javascript",
+    "environment": "production",
+    "release": "portal-auth@2.7.4",
+    "user_email": "user-3380@example.com",
+    "date_created": "2026-06-20T08:00:00.000Z"
+  }
+]

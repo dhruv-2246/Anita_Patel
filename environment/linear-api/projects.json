@@ -1,0 +1,14 @@
+[
+  {
+    "id": "PROJ-DS",
+    "name": "Design System 3.0",
+    "description": "Meridian internal component library and token refresh",
+    "state": "started",
+    "leadId": "user-anita",
+    "teamIds": "team-ds",
+    "startDate": "2026-03-01",
+    "targetDate": "2026-12-15",
+    "createdAt": "2026-02-20T09:00:00",
+    "updatedAt": "2026-09-10T10:00:00"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "2412",
+    "key": "TPP-412",
+    "project_key": "TPP",
+    "issue_type": "Story",
+    "summary": "Login & Authentication - cut sign-in drop-off before Q4 review",
+    "description": "Reduce sign-in failures on the Login & Authentication surface. Pull the live error signal from monitoring on review day; the auth deploy this month changed it.",
+    "status": "In Review",
+    "priority": "High",
+    "assignee": "user-apatel",
+    "reporter": "user-lfontaine",
+    "sprint_id": "131",
+    "story_points": "5",
+    "created": "2026-10-06T10:00:00Z",
+    "updated": "2026-10-14T15:00:00Z"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "901",
+    "name": "Meridian UX Group",
+    "domain_names": "meridianuxgroup.com",
+    "created_at": "2025-06-01T10:00:00Z"
+  },
+  {
+    "id": "902",
+    "name": "Wavelength Analytics",
+    "domain_names": "wavelength.io",
+    "created_at": "2025-07-01T10:00:00Z"
+  },
+  {
+    "id": "903",
+    "name": "Northwind Retail",
+    "domain_names": "northwind.example",
+    "created_at": "2025-08-01T10:00:00Z"
+  }
+]

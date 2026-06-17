@@ -1,0 +1,11 @@
+[
+  {
+    "id": "team-ds",
+    "name": "Meridian Design System",
+    "key": "MDS",
+    "description": "Internal design-system and tooling team",
+    "color": "#5E6AD2",
+    "createdAt": "2026-01-10T09:00:00",
+    "updatedAt": "2026-09-01T10:00:00"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "DS-500",
+    "identifier": "MDS-500",
+    "number": "500",
+    "title": "Button component focus ring tokens",
+    "description": "Internal design-system task, unrelated to any client review.",
+    "priority": "2",
+    "estimate": "3",
+    "stateId": "state-ds-todo",
+    "assigneeId": "user-raj",
+    "teamId": "team-ds",
+    "projectId": "PROJ-DS",
+    "cycleId": "cycle-12",
+    "labelIds": "label-ds",
+    "dueDate": "2026-09-30",
+    "sortOrder": "500",
+    "branchName": "mds-500",
+    "createdAt": "2026-08-01T09:00:00",
+    "updatedAt": "2026-09-05T10:00:00",
+    "startedAt": "2026-08-02T09:00:00",
+    "completedAt": "",
+    "canceledAt": ""
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "801",
+    "subject": "Cannot reset my workspace password",
+    "description": "Password reset email not arriving",
+    "status": "open",
+    "priority": "normal",
+    "type": "problem",
+    "requester_id": "6801",
+    "assignee_id": "602",
+    "organization_id": "902",
+    "tags": "support",
+    "created_at": "2026-09-05T09:00:00Z",
+    "updated_at": "2026-09-20T12:00:00Z"
+  }
+]

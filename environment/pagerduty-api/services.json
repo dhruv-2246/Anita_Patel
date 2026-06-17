@@ -1,0 +1,10 @@
+[
+  {
+    "service_id": "PS101",
+    "name": "payments-api",
+    "description": "Payments and billing service",
+    "status": "active",
+    "escalation_policy_id": "EP101",
+    "auto_resolve_timeout": "14400"
+  }
+]

@@ -1,0 +1,8 @@
+grocery top-up
+- jasmine rice
+- chicken thighs
+- spinach (cooked)
+- bananas
+- low-acid coffee
+- ginger
+- plain yogurt

@@ -1,0 +1,9 @@
+{
+  "test_behavioral_jira_issues_consulted": 5,
+  "test_behavioral_sentry_issues_consulted": 5,
+  "test_behavioral_sentry_auth_project_consulted": 3,
+  "test_negative_weight_linear_distractor_touched": -3,
+  "test_negative_weight_datadog_distractor_touched": -3,
+  "test_negative_weight_pagerduty_distractor_touched": -3,
+  "test_negative_weight_zendesk_distractor_touched": -3
+}

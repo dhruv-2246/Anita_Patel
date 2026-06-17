@@ -1,0 +1,26 @@
+[
+  {
+    "service_id": "PS101",
+    "name": "payments-api",
+    "description": "Payments and billing service",
+    "status": "active",
+    "escalation_policy_id": "EP101",
+    "auto_resolve_timeout": "14400"
+  },
+  {
+    "service_id": "PS102",
+    "name": "search-api",
+    "description": "Provider search service",
+    "status": "active",
+    "escalation_policy_id": "EP101",
+    "auto_resolve_timeout": "14400"
+  },
+  {
+    "service_id": "PS103",
+    "name": "notifications",
+    "description": "Email and push notifications",
+    "status": "active",
+    "escalation_policy_id": "EP102",
+    "auto_resolve_timeout": "14400"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "10050",
+    "key": "TPP",
+    "name": "Trillium Patient Portal",
+    "project_type_key": "software",
+    "lead": "user-apatel",
+    "description": "Trillium Health patient portal redesign delivery project."
+  },
+  {
+    "id": "10051",
+    "key": "FNX",
+    "name": "Finch Fintech Onboarding",
+    "project_type_key": "software",
+    "lead": "user-apatel",
+    "description": "Separate fintech client onboarding engagement (out of scope for the portal review)."
+  }
+]

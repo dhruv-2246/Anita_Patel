@@ -1,0 +1,122 @@
+[
+  {
+    "id": "2001",
+    "name": "Payments API p95 latency",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:trace.http.request.duration{service:payments-api} > 0.6",
+    "message": "Payments latency high",
+    "overall_state": "Alert",
+    "priority": "1",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2002",
+    "name": "Search API error rate",
+    "type": "metric alert",
+    "query": "sum(last_5m):sum:trace.errors{service:search-api}.as_count() > 50",
+    "message": "Search errors elevated",
+    "overall_state": "OK",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2003",
+    "name": "Cache hit ratio",
+    "type": "metric alert",
+    "query": "avg(last_15m):avg:cache.hit_ratio{*} < 0.8",
+    "message": "Cache ratio low",
+    "overall_state": "OK",
+    "priority": "3",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2004",
+    "name": "Queue depth backlog",
+    "type": "metric alert",
+    "query": "avg(last_10m):avg:queue.depth{service:worker} > 1000",
+    "message": "Queue backing up",
+    "overall_state": "Warn",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2005",
+    "name": "Host CPU saturation",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:system.cpu.user{*} > 90",
+    "message": "CPU saturated",
+    "overall_state": "OK",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2006",
+    "name": "Disk usage on db nodes",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:system.disk.in_use{role:db} > 0.85",
+    "message": "Disk filling",
+    "overall_state": "OK",
+    "priority": "3",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2007",
+    "name": "CDN origin errors",
+    "type": "metric alert",
+    "query": "sum(last_5m):sum:cdn.origin.5xx{*}.as_count() > 20",
+    "message": "Origin 5xx",
+    "overall_state": "OK",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2008",
+    "name": "Worker memory leak watch",
+    "type": "metric alert",
+    "query": "avg(last_30m):avg:process.rss{service:worker} > 1500000000",
+    "message": "Memory climbing",
+    "overall_state": "Warn",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2009",
+    "name": "DB connection pool",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:db.pool.in_use{*} > 0.9",
+    "message": "Pool near limit",
+    "overall_state": "OK",
+    "priority": "2",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  },
+  {
+    "id": "2010",
+    "name": "Email send failures",
+    "type": "metric alert",
+    "query": "sum(last_15m):sum:mailer.failures{*}.as_count() > 10",
+    "message": "Mailer failures",
+    "overall_state": "OK",
+    "priority": "3",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  }
+]

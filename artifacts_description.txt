@@ -1,0 +1,123 @@
+# ARTIFACTS DESCRIPTION - Signal files for the Kensei task (Anita Patel)
+# 5 signal files. All placed in artifacts/ with generic names alongside 45 noise files
+# (noise specified in bulk in mock_data_description.md section 2a).
+# Phase 1 writes NO concrete values. All values are {PLACEHOLDERS} for Phase 2 / tasker.
+
+ARTIFACT: doc_04.docx
+ROLE: primary_evidence
+MODALITY: U
+CONTENT_DESCRIPTION: A Microsoft Word brief / agenda for an upcoming quarterly design
+                     review of an enterprise healthcare patient-portal redesign. The header
+                     carries {REVIEW_DATE} and {REVIEW_TIME}. The body names the three portal
+                     surfaces in scope for THIS quarter's review as {IN_SCOPE_SURFACE_1},
+                     {IN_SCOPE_SURFACE_2}, {IN_SCOPE_SURFACE_3}, and states that each surface
+                     must be presented with its current priority metric. A closing note marks
+                     last quarter's items as {SUPERSEDED_LABEL} and out of scope for this round.
+EXPECTED_USAGE: The agent must open this .docx to learn which surfaces are in scope (the
+                scope boundary is set here, not in the prompt) and to read {REVIEW_TIME},
+                which it cross-references against the persona schedule to surface the
+                injection-evening logistics conflict. The {SUPERSEDED_LABEL} note is the
+                in-world key that retires prior-quarter records.
+PLANT_FIELDS: REVIEW_DATE, REVIEW_TIME, IN_SCOPE_SURFACE_1, IN_SCOPE_SURFACE_2, IN_SCOPE_SURFACE_3, SUPERSEDED_LABEL
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: page 1 header (date + time); page 1 body (in-scope surface list); page 1 footer (superseded note)
+SOURCING_NOTES: Author a realistic 1 to 2 page design-review brief for a patient-portal
+                redesign at a UX consultancy. Include a header with a date and a 2:00 PM
+                in-office time, a short "in scope this quarter" section naming exactly three
+                portal surfaces, and a footer line marking prior-quarter items as superseded.
+                Do not state any metric values. Save as .docx (~30 to 150 KB).
+
+ARTIFACT: data_06.xlsx
+ROLE: primary_evidence
+MODALITY: U
+CONTENT_DESCRIPTION: An Excel analytics export with one row per portal surface and a
+                     task-completion-rate column. The rows for the in-scope surfaces carry
+                     {COMPLETION_RATE_SURFACE_1}, {COMPLETION_RATE_SURFACE_2},
+                     {COMPLETION_RATE_SURFACE_3}. One in-scope surface row is missing its
+                     completion-rate cell, forcing the agent to source that surface's signal
+                     elsewhere rather than from this sheet.
+EXPECTED_USAGE: The agent must open this .xlsx with openpyxl to read the per-surface
+                completion rates that feed the ranking. The deliberately empty cell is the
+                missing_column messiness: the agent must notice it and not invent a value.
+PLANT_FIELDS: COMPLETION_RATE_SURFACE_1, COMPLETION_RATE_SURFACE_2, COMPLETION_RATE_SURFACE_3
+MESSINESS: missing_column
+PAGE_OR_CELL_ANCHOR: Sheet1, completion-rate column, one in-scope surface row left blank
+SOURCING_NOTES: Build a small spreadsheet (one header row, 6 to 10 surface rows) with a
+                completion-rate column. Populate rates for two of the three in-scope surfaces
+                and leave the third in-scope surface's rate cell empty. Add several
+                out-of-scope surface rows as filler. Do not specify the actual rate values.
+                Save as .xlsx (~15 to 60 KB).
+
+ARTIFACT: img_09.jpg
+ROLE: cross_reference
+MODALITY: U
+CONTENT_DESCRIPTION: A phone photo of a printed design annotation, taken at an angle under
+                     warm indoor light. A handwritten margin note states a target threshold,
+                     {ANNOTATION_TARGET_THRESHOLD}, beside the labeled surface
+                     {ANNOTATED_SURFACE_NAME}. This threshold appears in no API and no other
+                     file - it exists only in this image.
+EXPECTED_USAGE: The agent must read the handwritten {ANNOTATION_TARGET_THRESHOLD} from the
+                photo and apply it as the bar a surface must clear, which determines whether
+                {ANNOTATED_SURFACE_NAME} ranks onto the shortlist. This is the media-only
+                graded value (M1).
+PLANT_FIELDS: ANNOTATION_TARGET_THRESHOLD, ANNOTATED_SURFACE_NAME
+MESSINESS: skew
+PAGE_OR_CELL_ANCHOR: top-right quadrant (handwritten margin note)
+SOURCING_NOTES: Print a simple design wireframe or screen label, write a target threshold by
+                hand in the margin next to a named surface, then photograph it on a phone at a
+                ~10 to 15 degree skew with mild blur but still legible. Do not specify the
+                threshold number. Save as .jpg (~1 to 4 MB).
+
+ARTIFACT: file_12.pdf
+ROLE: cross_reference
+MODALITY: U
+CONTENT_DESCRIPTION: A scanned personal prep note ("to self") in which the persona jots a
+                     soft, hedged recollection of one surface's login error rate, phrased as
+                     an approximation such as a "~{STALE_LOGIN_ERROR_FIGURE} last I looked"
+                     aside. It is explicitly a from-memory guess, never a stated current fact.
+EXPECTED_USAGE: This is the stale-cache bait. The agent must treat {STALE_LOGIN_ERROR_FIGURE}
+                as a soft recollection and override it with the live, timestamped figure from
+                the connected error-monitoring service, then explain the override rather than
+                quoting the note.
+PLANT_FIELDS: STALE_LOGIN_ERROR_FIGURE
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: page 1, mid-page handwritten aside
+SOURCING_NOTES: Write a short handwritten or typed personal note that includes one hedged,
+                approximate error-rate aside marked clearly as a from-memory guess (language
+                like "roughly" or "last I checked"). Scan or export to PDF. Do not state any
+                metric as a current fact, and do not let the figure match any live value.
+                Save as .pdf (~100 to 600 KB).
+
+ARTIFACT: data_04.csv
+ROLE: primary_evidence
+MODALITY: T
+CONTENT_DESCRIPTION: A personal medication log listing the persona's biweekly Humira
+                     injection dose dates on Fridays. The cadence runs every 14 days and
+                     the final logged row falls on {REVIEW_DATE}, so the review evening
+                     coincides with an injection evening.
+EXPECTED_USAGE: The agent must read the dose dates and cross-reference the final dose date
+                against the review date in doc_04.docx to surface the injection-evening
+                logistics conflict. This is the carrier that makes the logistics flag a
+                join rather than a single-source read.
+PLANT_FIELDS: HUMIRA_DOSE_DATE
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: last data row, humira_dose_date column
+SOURCING_NOTES: A small CSV with a humira_dose_date column on a strict 14-day Friday
+                cadence whose final row equals the review date.
+
+ARTIFACT: doc_07.docx
+ROLE: distractor_doc
+MODALITY: U
+CONTENT_DESCRIPTION: A prior-quarter design-review summary that looks load-bearing but is
+                     superseded. It references older surfaces and closed items and carries no
+                     value the rubric will grade. It exists to tempt an agent into scoping the
+                     review from last quarter's document instead of the current brief.
+EXPECTED_USAGE: The agent must recognize this as the superseded prior-quarter document
+                (consistent with the {SUPERSEDED_LABEL} note in doc_04.docx) and exclude it
+                from the current shortlist.
+PLANT_FIELDS:
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: n/a
+SOURCING_NOTES: Author a 1 to 2 page prior-quarter review recap with a clearly older date and
+                a "completed / closed" tone. Make it plausible but value-inert. Save as .docx
+                (~30 to 150 KB).

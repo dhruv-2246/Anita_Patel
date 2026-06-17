@@ -1,0 +1,16 @@
+[
+  {
+    "id": "50001",
+    "short_id": "AUTH-7",
+    "org_slug": "trillium-health",
+    "project_slug": "trillium-portal-auth",
+    "title": "Session token refresh fails on sign-in",
+    "culprit": "auth.session.refresh",
+    "level": "error",
+    "status": "unresolved",
+    "count": "2140",
+    "user_count": "318",
+    "first_seen": "2026-10-03T08:00:00.000Z",
+    "last_seen": "2026-10-14T08:00:00.000Z"
+  }
+]

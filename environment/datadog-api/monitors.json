@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2001",
+    "name": "Payments API p95 latency",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:trace.http.request.duration{service:payments-api} > 0.6",
+    "message": "Payments latency high",
+    "overall_state": "Alert",
+    "priority": "1",
+    "tags": "team:platform",
+    "created": "2025-12-01T10:00:00+00:00",
+    "modified": "2026-09-26T09:00:00+00:00"
+  }
+]
